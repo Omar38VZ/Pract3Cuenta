@@ -3,19 +3,16 @@ public class Cuenta {
     private int id;
     private double balanceCuenta; 
     private double annualInterestRate;
-    //private Date dateCreated;
 
 public Cuenta () {      
     this.id = 0;
     this.balanceCuenta = 0;
     this.annualInterestRate = 0;
-    //this.dateCreated = new Date();
 }
 public Cuenta (int id, double balanceCuenta) {
     this.id = id;
     this.balanceCuenta = balanceCuenta;
     this.annualInterestRate = 0;
-    //this.dateCreated = new Date();
 }
 
 
@@ -47,7 +44,7 @@ public double getMonthlyInterestRate (double monthlyInterestRate, double balance
 //this.balanceCuenta = balanceCuenta;
 this.annualInterestRate = annualInterestRate;
 
-    monthlyInterestRate = (annualInterestRate / 12) / 100;
+    monthlyInterestRate = (annualInterestRate / 12) /100;
     return monthlyInterestRate;
 }
 
@@ -56,6 +53,12 @@ monthlyInterest = balanceCuenta * monthlyInterestRate;
 return monthlyInterest; 
 }
 
+public void withdraw ( double amount){
+    balanceCuenta -= amount;
+}
 
+public void deposit ( double amount){
+    balanceCuenta += amount;    
+}
 }
 
